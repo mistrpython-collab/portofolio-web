@@ -443,8 +443,9 @@ if(e.target===lightbox)closeLB();
 document.addEventListener('keydown',e=>{
 if(e.key==='Escape'&&lightbox.classList.contains('open'))closeLB();
 });
+
 window.addEventListener('resize',()=>{
-if(lightbox.classList.contains('open'))fitLB();
+if (lightbox.classList.contains('open'))fitLB();
 });
 
 </script>
